@@ -1,24 +1,28 @@
-# S Rakshitha - Portfolio
+# Raakhi - Portfolio
 
-Welcome to my portfolio! I am an Electronics and Communication Engineering graduate with a passion for technology and innovation.
+Welcome to my portfolio! I am an Electronics and Communication Engineering
+graduate with a passion for technology and innovation.
 
 ## About Me
-I am Rakshitha, with hands-on experience in software development, embedded systems, testing and system-level debugging through a DRDO internship and technical projects. Proficient in C, C++, and Python with a solid understanding of OS, Linux, and networking protocols. Eager to apply my problem- solving skills and contribute to a team.
+I am Raakhi, with hands-on experience in Python software development, testing,
+debugging, automation and embedded systems through a DRDO internship, a
+robotics and AI internship and technical projects. Proficient in Python, C and
+C++, with exposure to Linux, Git, operating systems and computer networks.
+Eager to apply my problem-solving skills and contribute to a team.
 
 ## Skills
 - **Technical Skills**:
-  - Embedded Systems and IoT
   - Python
-  - C/C++ 
+  - C and C++
   - Embedded C
+  - Embedded Systems and IoT
   - RTOS
   - Computer Networks
-  - Communication Protocols- I2C, SPI, UART
+  - Communication Protocols (I2C, SPI, UART)
   - MATLAB
-  - AI/ ML
+  - AI/ML
   - Java (Basics)
-  - HTML/ CSS
-
+  - HTML/CSS
 
 - **Soft Skills**:
   - Adaptability
@@ -27,28 +31,26 @@ I am Rakshitha, with hands-on experience in software development, embedded syste
   - Time Management
   - Leadership
 
-## Projects
-1. **Hand Gesture Control Video Player System**: Developed using Python, OpenCV, embedded systems, and IoT for hands-free video playback control.
-2. **Security Door Buzzer System**: Created a buzzer system that activates upon unauthorized access using embedded systems.
-3. **Array Multiplier [4X4 Bit]**: Designed and implemented using Verilog HDL in Model Sim for efficient multiplication of arrays.
-4. **Image Steganography using LSB-DWT**: Developing in VS code using Python for secure communication.
+## Portfolio Sections
+About, Skills, Experience, Projects, Education, Certifications,
+Extracurricular activities and volunteering, and Contact
 
-## Certificates
-- [Basics of Python](./python.png) - Infosys Springboard
-- [Internet of Things Foundation Certification](./IoT.png) - Infosys Springboard
-- [TCS iON Career Edge Young Professional](./TCS iON.png) - TCS iON
-- [Volunteering Certificate](./Volunteering.png) - Youth for Seva
+## Features
+- Responsive layout for phones and laptops
+- Light and dark modes
+- Scroll progress bar and fade-in sections
+- Interactive cards
 
-## Hobbies
-- Cycling
-- Playing Badminton
-- Outing with Friends
-- Crafting
-- Drawing
-- Gardening
+## Built With
+HTML, CSS and JavaScript
 
-## Contact
-Feel free to reach out for internships, jobs, or collaborations:
-- Phone: +91 7795714622
-- Email: [rakshithasrc22@gmail.com](mailto:rakshithasrc22@gmail.com)
-- LinkedIn: [S Rakshitha](https://www.linkedin.com/in/s-rakshitha21)
+## Files
+| File | Purpose |
+|------|---------|
+| `index.html` | Page content |
+| `style.css` | Design |
+| `script.js` | Interactive effects |
+| `resume.pdf` | Downloadable resume |
+
+## How to Run
+Download the project and open `index.html` in a web browser.
